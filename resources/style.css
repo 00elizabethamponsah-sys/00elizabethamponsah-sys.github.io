@@ -1,0 +1,169 @@
+:root {
+  color: #64748B;
+}
+body {
+  background: #F3F6FA;
+  padding: 0px;
+  margin: 0;
+  font-family: Times New Roman, sans-serif;
+}
+
+header{
+  display: flex;
+  justify-content: space-between;
+  background-color: #64748B;
+  width: 100%;
+  border-bottom: 5px solid white;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 80px;
+  color: #26364A;
+}
+
+nav {
+ align-items: center;
+ width: auto;
+ height: auto;
+ padding: 20px;
+ margin-right: 25px;
+ display: flex;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+  color: black;
+}
+
+/**BUTTONS IN THE NAV SECTION**/
+#myprojects {
+ border-radius: 10px;
+ padding: 10px;
+ width: auto;
+ height: auto;
+ font-size: 20px;
+ text-align: center;
+ transition-duration: 0.4s;
+ background-color: #DBEAFE;
+}
+
+
+#myskills {
+ border-radius: 10px;
+ padding: 10px;
+ width: auto;
+ height: auto;
+ font-size: 20px;
+ text-align: center;
+ transition-duration: 0.4s;
+ background-color: #DBEAFE;
+}
+
+#contactme {
+ border-radius: 10px;
+ padding: 10px;
+ width: auto;
+ height: auto;
+ font-size: 20px;
+ text-align: center;
+ transition-duration: 0.4s;
+ background-color: #DBEAFE;
+}
+
+
+#myeducation {
+ border-radius: 10px;
+ padding: 10px;
+ width: auto;
+ height: auto;
+ font-size: 20px;
+ text-align: center;
+ transition-duration: 0.4s;
+ background-color: #DBEAFE;
+}
+
+h2 {
+  text-decoration: underline;
+  margin-left: 50px;
+}
+
+#mypicture {
+  border: 3px solid black;
+  float: right;
+}
+
+h3 {
+  font-size: 40px;
+  margin-left: 50px;
+  text-decoration: underline;
+}
+
+p {
+  line-height: 55px;
+  font-size: 30px;
+}
+
+#skills {
+  font-size: 30px;
+  text-align: left;
+}
+
+.myeducation {
+  font-size: 30px;
+  text-align: left;
+}
+
+button {
+  border-radius: 8px;
+  margin-left: 10px;
+}
+
+.connect {
+  text-align: center;
+  padding: 40px;
+}
+
+.contact h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  color: #26364A;
+  margin-bottom: 25px;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-size: 25px;
+}
+
+/*PROJECT.HTML*/
+.programming-languages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 30px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.programming-languages h3 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.programming-languages i {
+    font-size: 45px;
+    color: #26364A;
+}
+
+
+@media only screen and (max-width: 600) {
+  header { 
+    display: none;
+  }
+}
